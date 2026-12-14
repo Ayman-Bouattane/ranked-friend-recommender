@@ -2,6 +2,10 @@
 
 This Python application is an interactive friend recommendation system that visualizes a social network graph and provides **ranked friend suggestions** using **Breadth-First Search (BFS)**. The GUI is built with **Tkinter**, and the graph is visualized with **NetworkX** and **Matplotlib**.
 
+![Demo](docs/demo.png)
+
+The sample network has 40 users and 116 friendships.
+
 ---
 
 ## 🎯 Features
@@ -16,7 +20,7 @@ This Python application is an interactive friend recommendation system that visu
 ## 📁 File Structure
 
 ```
-├── main.py               # Main application script
+├── friend_recommender_gui.py   # Main application script
 ├── users.csv             # List of user names
 ├── friendships.csv       # User-to-user friendships
 └── README.md             # Project documentation
@@ -79,7 +83,7 @@ pip install pandas matplotlib networkx
 ### Run the App
 
 ```bash
-python main.py
+python friend_recommender_gui.py
 ```
 
 Then click on any node in the graph to get friend suggestions.
@@ -95,16 +99,4 @@ Then click on any node in the graph to get friend suggestions.
 
 ## 🧑‍💻 Author
 
-Developed by \[Your Name]. Contributions and feedback are welcome!
-
----
-
-## 📜 License
-
-This project is licensed under the MIT License.
-
----
-
-## 📸 Demo
-
-> *(Optional)* Add a screenshot or a GIF of the application in action for better understanding.
+Ayman Bouattane
